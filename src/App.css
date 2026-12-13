@@ -1,0 +1,95 @@
+#root {
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.app {
+  width: 1500px;
+  margin-inline: auto;
+}
+
+.table {
+  border-spacing: 0;
+  font-size: 0.775rem;
+  letter-spacing: 1px;
+}
+
+.table__caption {
+  caption-side: bottom;
+  padding-block: 0.5rem;
+}
+
+.table__row:nth-child(odd) {
+  background-color: var(--color-row-odd);
+}
+
+.table__row:nth-child(even) {
+  background-color: var(--color-row-even);
+}
+
+.table__header {
+  padding: 0.75rem;
+  background-color: var(--color-header);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.table__header--sticky, .table__header--row {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+}
+
+.table__header--row {
+  background-color: inherit;
+  border-left: 4px solid var(--color-accent);
+  color: var(--color-value);
+  text-align: left;
+}
+
+.table__header--facts {
+  width: 350px;
+}
+
+.table__cell {
+  padding: 0.75rem;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-value);
+  text-align: center;
+}
+
+.table__facts {
+  padding-left: 0.5rem;
+}
+
+.table__fact {
+  text-align: left;
+}
+
+.sources {
+  padding: 0.5rem;
+  list-style-type: none;
+}
+
+.source__marker {
+  margin-right: 0.25rem;
+}
+
+.source__link {
+  color: var(--color-value);
+  -webkit-tap-highlight-color: transparent;
+  text-decoration-line: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .table__row:hover {
+    background-color: var(--color-row-hover);
+  }
+
+  .source__link:hover {
+    text-decoration-line: underline;
+    text-underline-offset: 4px;
+  }
+}
